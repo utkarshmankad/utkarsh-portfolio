@@ -33,7 +33,19 @@ export default function Home() {
 
     <section className="section shell" id="products" aria-labelledby="products-title"><SectionTitle number="02" label="Products" id="products-title">Platforms and public systems I helped bring to life.</SectionTitle><div className="product-grid">{products.map((product, index) => <a href={product.href} target="_blank" rel="noreferrer" key={product.name} data-analytics-event="product_click" data-analytics-label={product.name}><small>0{index + 1} / {product.meta}</small><h3>{product.name}</h3><p>{product.description}</p><span>View the product ↗</span></a>)}</div></section>
 
-    <section className="section shell" id="projects" aria-labelledby="projects-title"><SectionTitle number="03" label="Independent work" id="projects-title">Tools I built to solve problems I know firsthand.</SectionTitle><div className="project-grid">{projects.map(project => <a href={project.href} target="_blank" rel="noreferrer" key={project.name} data-analytics-event="project_click" data-analytics-label={project.name}><span className="project-tech">{project.tech}</span><h3>{project.name}</h3><p>{project.description}</p><b>View the project ↗</b></a>)}</div></section>
+    <section className="section shell" id="projects" aria-labelledby="projects-title">
+      <SectionTitle number="03" label="Independent work" id="projects-title">Tools I built to solve problems I know firsthand.</SectionTitle>
+      <div className="project-grid">
+        {projects.map(project => (
+          <a href={project.href} target="_blank" rel="noreferrer" key={project.name} data-analytics-event="project_click" data-analytics-label={project.name}>
+            <span className="project-tech">{project.tech}</span>
+            <h3>{project.name}{project.status && <small> · {project.status}</small>}</h3>
+            <p>{project.description}</p>
+            <b>View repository ↗</b>
+          </a>
+        ))}
+      </div>
+    </section>
 
     <section className="oss-section" id="open-source" aria-labelledby="oss-title"><div className="shell"><SectionTitle number="04" label="Open source" id="oss-title">Changes I’ve contributed to other teams’ codebases.</SectionTitle><div className="oss-grid">{contributions.map(item => <a href={item.href} target="_blank" rel="noreferrer" key={`${item.project}-${item.code}`} data-analytics-event="oss_click" data-analytics-label={`${item.project} ${item.code}`}><div><span>{item.project}</span><i className={item.status.toLowerCase()}>{item.status}</i></div><small>{item.code}</small><h3>{item.title}</h3><p>{item.detail}</p><b>View the pull request ↗</b></a>)}</div></div></section>
 
