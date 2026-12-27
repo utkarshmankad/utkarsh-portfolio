@@ -9,7 +9,7 @@ Language: English
 
 - Experience: leadership roles at Oracle, Fynd / Reliance Industries, and CDAC / Government of India.
 - Products: Oracle AI Data Platform, Reliance B2B Commerce, Namma Metro, and Smart Water Network.
-- Independent work: Isha Smart Helpdesk Assistant, Job Tracker, JD Fit Checker, and ReportAPI.
+- Independent work: CDC Lab, Invoice Intel (in development), IoT Streaming Platform, and Isha Smart Helpdesk Assistant.
 - Open source: contributions to AutoMQ, RisingWave, and FIWARE.
 - Writing: practical articles about AI/RAG systems, canary deployments, and Spark connector architecture.
 

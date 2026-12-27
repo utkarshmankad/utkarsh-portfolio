@@ -27,10 +27,26 @@ export const products = [
 ];
 
 export const projects = [
+  {
+    name: "CDC Lab",
+    href: "https://github.com/utkarshmankad/cdc-lab",
+    tech: "Java / Kafka / Iceberg",
+    description: "I built a local lab to stream retail transactions from PostgreSQL through Debezium and Kafka into Iceberg, with an 8 GiB budget for the entire stack.",
+  },
+  {
+    name: "Invoice Intel",
+    status: "In development",
+    href: "https://github.com/utkarshmankad/invoice-intel",
+    tech: "Java / Spring Boot / OCR",
+    description: "I’m building a tool that reads GST invoices, redacts personal details before sending data to a model, and flags discrepancies against purchase records for review.",
+  },
+  {
+    name: "IoT Streaming Platform",
+    href: "https://github.com/utkarshmankad/iot-streaming-platform",
+    tech: "Rust / TimescaleDB / React",
+    description: "I simulated environmental sensors so I could pause individual streams and follow readings from a Rust gateway to a dashboard showing trends over time.",
+  },
   { name: "Isha — Smart Helpdesk Assistant", href: "https://github.com/utkarshmankad/isha-indigo-rag", tech: "LangGraph / RAG", description: "I built Isha to test what a trustworthy airline support assistant needs in practice: hybrid retrieval, cited answers, confidence checks, memory, multilingual support, and a clean API." },
-  { name: "Job Tracker", href: "https://github.com/utkarshmankad/job-tracker", tech: "Python / React", description: "I wanted one private place to follow a job search, so I built a local-first tool that turns incoming job emails into an application pipeline." },
-  { name: "JD Fit Checker", href: "https://jd-fit-checker.vercel.app", tech: "Next.js / AI", description: "I built this to answer a practical question quickly: is a role worth pursuing? It scores the match, explains gaps, and keeps the decision visible." },
-  { name: "ReportAPI", href: "https://reportapi.vercel.app", tech: "TypeScript / Next.js", description: "An experiment in making report creation and sharing simpler, with the workflow reduced to the parts people actually need." },
 ];
 
 export const contributions = [
